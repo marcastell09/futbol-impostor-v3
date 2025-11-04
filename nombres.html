@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Introduce los nombres</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; background-color: #f9f9f9; }
+        input, button { font-size: 18px; padding: 10px; margin: 5px; border-radius: 10px; }
+        button { background-color: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0069d9; }
+    </style>
+</head>
+<body>
+    <h1>Introduce los nombres</h1>
+    <form method="POST">
+        {% for i in range(num) %}
+            <input type="text" name="jugador{{i}}" placeholder="Jugador {{i+1}}" required><br>
+        {% endfor %}
+        <button type="submit">Empezar</button>
+    </form>
+</body>
+</html>

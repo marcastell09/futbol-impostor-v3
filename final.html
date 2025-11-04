@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fin del Juego</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; background-color: #fff3e0; }
+        h1 { color: #e65100; }
+        p { font-size: 22px; }
+    </style>
+</head>
+<body>
+    <h1>🏁 Fin del Juego 🏁</h1>
+    <p>El impostor era: <strong>{{ impostor }}</strong></p>
+    <p>El futbolista del grupo era: <strong>{{ futbolista }}</strong></p>
+    <a href="{{ url_for('index') }}"><button>Volver a jugar</button></a>
+</body>
+</html>
